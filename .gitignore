@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider
+.vs/
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
